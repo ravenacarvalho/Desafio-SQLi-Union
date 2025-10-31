@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row">
+  <div class="col-md-8 mx-auto">
+    <div class="card shadow-sm">
+      <div class="card-body">
+        <h3 class="card-title">Sistema de Busca - vulnerável a UNION-based SQLi</h3>
+        <p class="card-text">
+          Use a busca abaixo para encontrar cursos. Dica: experimente manipular o parâmetro <code>q</code>.
+        </p>
+        <form action="/search" method="get" class="mb-3">
+          <div class="input-group">
+            <input name="q" class="form-control" placeholder="Procure por 'Security', 'Web', etc.">
+            <button class="btn btn-primary">Buscar</button>
+          </div>
+        </form>
+        <div class="alert alert-info small">
+          Objetivo (CTF): usar uma injeção UNION para adicionar uma linha nos resultados que revele a flag guardada em <code>users.notes</code>.
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
