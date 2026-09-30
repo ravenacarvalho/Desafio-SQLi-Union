@@ -1,5 +1,5 @@
 # Sistema de Busca vulnerável a UNION-based SQLi (Fácil)
-Residência em Segurança da Informação — desafio de UNION-based SQL Injection.
+Residência em Segurança da Informação - desafio de UNION-based SQL Injection.
 
 ## Objetivo
 Explorar a busca `/search?q=...` usando UNION SELECT para injetar uma linha que mostre a flag guardada em `users.notes` (usuário `admin`).
